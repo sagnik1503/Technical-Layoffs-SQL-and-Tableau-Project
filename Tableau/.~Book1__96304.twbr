@@ -1,0 +1,2136 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0912.2314                               -->
+<workbook original-version='18.1' source-build='2025.2.3 (20252.25.0912.2314)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='By_Country' inline='true' name='federated.0mszysu0rje2ps1h9dwkl1l0hq63' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='kpi_laid_off_by_country' name='textscan.15chlu40ihqqdo19uetpj13edvk6'>
+            <connection class='textscan' directory='/Users/sagnikghosh/Desktop/Global-Layoffs-SQL-Project/Data/Outputs' filename='kpi_laid_off_by_country.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.15chlu40ihqqdo19uetpj13edvk6' name='kpi_laid_off_by_country.csv' table='[kpi_laid_off_by_country#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+            <column datatype='string' name='country' ordinal='0' />
+            <column datatype='integer' name='total_laid_off' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[kpi_laid_off_by_country.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[country]</local-name>
+            <parent-name>[kpi_laid_off_by_country.csv]</parent-name>
+            <remote-alias>country</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[kpi_laid_off_by_country.csv_882FCDEE919F4C989B9B5F664B3FBAB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_laid_off</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_laid_off]</local-name>
+            <parent-name>[kpi_laid_off_by_country.csv]</parent-name>
+            <remote-alias>total_laid_off</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[kpi_laid_off_by_country.csv_882FCDEE919F4C989B9B5F664B3FBAB4]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='kpi_laid_off_by_country.csv' datatype='table' name='[__tableau_internal_object_id__].[kpi_laid_off_by_country.csv_882FCDEE919F4C989B9B5F664B3FBAB4]' role='measure' type='quantitative' />
+      <column caption='Country' datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Total Laid Off' datatype='integer' name='[total_laid_off]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='/Users/sagnikghosh/Documents/My Tableau Repository/Datasources/By_Country.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='10/21/2025 10:09:26 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <refresh>
+            <refresh-event add-from-file-path='By_Country' increment-value='%null%' refresh-type='create' rows-inserted='15' timestamp-start='2025-10-21 10:09:26.715' />
+          </refresh>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>country</remote-alias>
+              <ordinal>0</ordinal>
+              <family>kpi_laid_off_by_country.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>15</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[kpi_laid_off_by_country.csv_882FCDEE919F4C989B9B5F664B3FBAB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_laid_off</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[total_laid_off]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_laid_off</remote-alias>
+              <ordinal>1</ordinal>
+              <family>kpi_laid_off_by_country.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[kpi_laid_off_by_country.csv_882FCDEE919F4C989B9B5F664B3FBAB4]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Australia&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='kpi_laid_off_by_country.csv' id='kpi_laid_off_by_country.csv_882FCDEE919F4C989B9B5F664B3FBAB4'>
+            <properties context=''>
+              <relation connection='textscan.15chlu40ihqqdo19uetpj13edvk6' name='kpi_laid_off_by_country.csv' table='[kpi_laid_off_by_country#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='string' name='country' ordinal='0' />
+                  <column datatype='integer' name='total_laid_off' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='By_Industry' inline='true' name='federated.0l7s76h1he7r8z16f0bbn0ddbiw9' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='kpi_laid_off_by_industry' name='textscan.1fo7zmu00ap8v21a5ar1l1o2fjjt'>
+            <connection class='textscan' directory='/Users/sagnikghosh/Desktop/Global-Layoffs-SQL-Project/Data/Outputs' filename='kpi_laid_off_by_industry.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1fo7zmu00ap8v21a5ar1l1o2fjjt' name='kpi_laid_off_by_industry.csv' table='[kpi_laid_off_by_industry#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+            <column datatype='string' name='industry' ordinal='0' />
+            <column datatype='integer' name='total_laid_off' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[kpi_laid_off_by_industry.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>industry</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[industry]</local-name>
+            <parent-name>[kpi_laid_off_by_industry.csv]</parent-name>
+            <remote-alias>industry</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[kpi_laid_off_by_industry.csv_E9D21003C85C4A3AACD591F140FDCD8D]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_laid_off</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_laid_off]</local-name>
+            <parent-name>[kpi_laid_off_by_industry.csv]</parent-name>
+            <remote-alias>total_laid_off</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[kpi_laid_off_by_industry.csv_E9D21003C85C4A3AACD591F140FDCD8D]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='kpi_laid_off_by_industry.csv' datatype='table' name='[__tableau_internal_object_id__].[kpi_laid_off_by_industry.csv_E9D21003C85C4A3AACD591F140FDCD8D]' role='measure' type='quantitative' />
+      <column caption='Industry' datatype='string' name='[industry]' role='dimension' type='nominal' />
+      <column caption='Total Laid Off' datatype='integer' name='[total_laid_off]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='/Users/sagnikghosh/Documents/My Tableau Repository/Datasources/By_Industry.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='10/21/2025 10:09:33 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <refresh>
+            <refresh-event add-from-file-path='By_Industry' increment-value='%null%' refresh-type='create' rows-inserted='15' timestamp-start='2025-10-21 10:09:33.110' />
+          </refresh>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>industry</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[industry]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>industry</remote-alias>
+              <ordinal>0</ordinal>
+              <family>kpi_laid_off_by_industry.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>15</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[kpi_laid_off_by_industry.csv_E9D21003C85C4A3AACD591F140FDCD8D]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_laid_off</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[total_laid_off]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_laid_off</remote-alias>
+              <ordinal>1</ordinal>
+              <family>kpi_laid_off_by_industry.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[kpi_laid_off_by_industry.csv_E9D21003C85C4A3AACD591F140FDCD8D]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Australia&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='kpi_laid_off_by_industry.csv' id='kpi_laid_off_by_industry.csv_E9D21003C85C4A3AACD591F140FDCD8D'>
+            <properties context=''>
+              <relation connection='textscan.1fo7zmu00ap8v21a5ar1l1o2fjjt' name='kpi_laid_off_by_industry.csv' table='[kpi_laid_off_by_industry#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='string' name='industry' ordinal='0' />
+                  <column datatype='integer' name='total_laid_off' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='By_Year' inline='true' name='federated.1a93rye0fqfwgy1ck2t1d18y1nbq' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='By_Year' name='textscan.0r1kgi30hp9cb315l2f4h1szlthe'>
+            <connection class='textscan' directory='/Users/sagnikghosh/Desktop/Global-Layoffs-SQL-Project/Data/Outputs' filename='kpi_laid_off_by_year.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0r1kgi30hp9cb315l2f4h1szlthe' name='kpi_laid_off_by_year.csv' table='[kpi_laid_off_by_year#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+            <column datatype='integer' name='year' ordinal='0' />
+            <column datatype='integer' name='total_laid_off' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[kpi_laid_off_by_year.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[kpi_laid_off_by_year.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[kpi_laid_off_by_year.csv_E6BE88969FF449568C41C16188D079AC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_laid_off</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_laid_off]</local-name>
+            <parent-name>[kpi_laid_off_by_year.csv]</parent-name>
+            <remote-alias>total_laid_off</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[kpi_laid_off_by_year.csv_E6BE88969FF449568C41C16188D079AC]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='kpi_laid_off_by_year.csv' datatype='table' name='[__tableau_internal_object_id__].[kpi_laid_off_by_year.csv_E6BE88969FF449568C41C16188D079AC]' role='measure' type='quantitative' />
+      <column caption='Total Laid Off' datatype='integer' name='[total_laid_off]' role='measure' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='/Users/sagnikghosh/Documents/My Tableau Repository/Datasources/By_Year.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='10/21/2025 10:09:40 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <refresh>
+            <refresh-event add-from-file-path='By_Year' increment-value='%null%' refresh-type='create' rows-inserted='6' timestamp-start='2025-10-21 10:09:40.332' />
+          </refresh>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>year</remote-alias>
+              <ordinal>0</ordinal>
+              <family>kpi_laid_off_by_year.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[kpi_laid_off_by_year.csv_E6BE88969FF449568C41C16188D079AC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_laid_off</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[total_laid_off]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_laid_off</remote-alias>
+              <ordinal>1</ordinal>
+              <family>kpi_laid_off_by_year.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[kpi_laid_off_by_year.csv_E6BE88969FF449568C41C16188D079AC]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Australia&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='kpi_laid_off_by_year.csv' id='kpi_laid_off_by_year.csv_E6BE88969FF449568C41C16188D079AC'>
+            <properties context=''>
+              <relation connection='textscan.0r1kgi30hp9cb315l2f4h1szlthe' name='kpi_laid_off_by_year.csv' table='[kpi_laid_off_by_year#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='integer' name='year' ordinal='0' />
+                  <column datatype='integer' name='total_laid_off' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Funding_vs_Layoffs' inline='true' name='federated.0kqyrxx1x9oghx1gv3ytq1jhars8' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='adv_funding_quintiles_vs_layoffs' name='textscan.0wqrh7j03wk0kh15ijccs0v87h1i'>
+            <connection class='textscan' directory='/Users/sagnikghosh/Desktop/Global-Layoffs-SQL-Project/Data/Outputs' filename='adv_funding_quintiles_vs_layoffs.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0wqrh7j03wk0kh15ijccs0v87h1i' name='adv_funding_quintiles_vs_layoffs.csv' table='[adv_funding_quintiles_vs_layoffs#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+            <column datatype='integer' name='fund_quintile' ordinal='0' />
+            <column datatype='integer' name='events' ordinal='1' />
+            <column datatype='real' name='median_laid_off' ordinal='2' />
+            <column datatype='real' name='avg_laid_off' ordinal='3' />
+            <column datatype='real' name='min_fund_m' ordinal='4' />
+            <column datatype='real' name='max_fund_m' ordinal='5' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[adv_funding_quintiles_vs_layoffs.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fund_quintile</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fund_quintile]</local-name>
+            <parent-name>[adv_funding_quintiles_vs_layoffs.csv]</parent-name>
+            <remote-alias>fund_quintile</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[adv_funding_quintiles_vs_layoffs.csv_0BDE62A454CA46F892A38D81BA9AD1AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>events</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[events]</local-name>
+            <parent-name>[adv_funding_quintiles_vs_layoffs.csv]</parent-name>
+            <remote-alias>events</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[adv_funding_quintiles_vs_layoffs.csv_0BDE62A454CA46F892A38D81BA9AD1AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>median_laid_off</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[median_laid_off]</local-name>
+            <parent-name>[adv_funding_quintiles_vs_layoffs.csv]</parent-name>
+            <remote-alias>median_laid_off</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[adv_funding_quintiles_vs_layoffs.csv_0BDE62A454CA46F892A38D81BA9AD1AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>avg_laid_off</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[avg_laid_off]</local-name>
+            <parent-name>[adv_funding_quintiles_vs_layoffs.csv]</parent-name>
+            <remote-alias>avg_laid_off</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[adv_funding_quintiles_vs_layoffs.csv_0BDE62A454CA46F892A38D81BA9AD1AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>min_fund_m</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[min_fund_m]</local-name>
+            <parent-name>[adv_funding_quintiles_vs_layoffs.csv]</parent-name>
+            <remote-alias>min_fund_m</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[adv_funding_quintiles_vs_layoffs.csv_0BDE62A454CA46F892A38D81BA9AD1AE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>max_fund_m</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[max_fund_m]</local-name>
+            <parent-name>[adv_funding_quintiles_vs_layoffs.csv]</parent-name>
+            <remote-alias>max_fund_m</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[adv_funding_quintiles_vs_layoffs.csv_0BDE62A454CA46F892A38D81BA9AD1AE]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='adv_funding_quintiles_vs_layoffs.csv' datatype='table' name='[__tableau_internal_object_id__].[adv_funding_quintiles_vs_layoffs.csv_0BDE62A454CA46F892A38D81BA9AD1AE]' role='measure' type='quantitative' />
+      <column caption='Avg Laid Off' datatype='real' name='[avg_laid_off]' role='measure' type='quantitative' />
+      <column caption='Events' datatype='integer' name='[events]' role='measure' type='quantitative' />
+      <column aggregation='Sum' caption='Fund Quintile' datatype='integer' name='[fund_quintile]' role='dimension' type='ordinal' />
+      <column caption='Max Fund M' datatype='real' name='[max_fund_m]' role='measure' type='quantitative' />
+      <column caption='Median Laid Off' datatype='real' name='[median_laid_off]' role='measure' type='quantitative' />
+      <column caption='Min Fund M' datatype='real' name='[min_fund_m]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='/Users/sagnikghosh/Documents/My Tableau Repository/Datasources/Funding_vs_Layoffs.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='10/21/2025 10:09:46 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <refresh>
+            <refresh-event add-from-file-path='Funding_vs_Layoffs' increment-value='%null%' refresh-type='create' rows-inserted='5' timestamp-start='2025-10-21 10:09:46.565' />
+          </refresh>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>fund_quintile</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[fund_quintile]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>fund_quintile</remote-alias>
+              <ordinal>0</ordinal>
+              <family>adv_funding_quintiles_vs_layoffs.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[adv_funding_quintiles_vs_layoffs.csv_0BDE62A454CA46F892A38D81BA9AD1AE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>events</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[events]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>events</remote-alias>
+              <ordinal>1</ordinal>
+              <family>adv_funding_quintiles_vs_layoffs.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[adv_funding_quintiles_vs_layoffs.csv_0BDE62A454CA46F892A38D81BA9AD1AE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>median_laid_off</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[median_laid_off]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>median_laid_off</remote-alias>
+              <ordinal>2</ordinal>
+              <family>adv_funding_quintiles_vs_layoffs.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[adv_funding_quintiles_vs_layoffs.csv_0BDE62A454CA46F892A38D81BA9AD1AE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>avg_laid_off</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[avg_laid_off]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>avg_laid_off</remote-alias>
+              <ordinal>3</ordinal>
+              <family>adv_funding_quintiles_vs_layoffs.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[adv_funding_quintiles_vs_layoffs.csv_0BDE62A454CA46F892A38D81BA9AD1AE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>min_fund_m</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[min_fund_m]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>min_fund_m</remote-alias>
+              <ordinal>4</ordinal>
+              <family>adv_funding_quintiles_vs_layoffs.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[adv_funding_quintiles_vs_layoffs.csv_0BDE62A454CA46F892A38D81BA9AD1AE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>max_fund_m</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[max_fund_m]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>max_fund_m</remote-alias>
+              <ordinal>5</ordinal>
+              <family>adv_funding_quintiles_vs_layoffs.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[adv_funding_quintiles_vs_layoffs.csv_0BDE62A454CA46F892A38D81BA9AD1AE]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-aliased-fields='true' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Australia&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='adv_funding_quintiles_vs_layoffs.csv' id='adv_funding_quintiles_vs_layoffs.csv_0BDE62A454CA46F892A38D81BA9AD1AE'>
+            <properties context=''>
+              <relation connection='textscan.0wqrh7j03wk0kh15ijccs0v87h1i' name='adv_funding_quintiles_vs_layoffs.csv' table='[adv_funding_quintiles_vs_layoffs#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='integer' name='fund_quintile' ordinal='0' />
+                  <column datatype='integer' name='events' ordinal='1' />
+                  <column datatype='real' name='median_laid_off' ordinal='2' />
+                  <column datatype='real' name='avg_laid_off' ordinal='3' />
+                  <column datatype='real' name='min_fund_m' ordinal='4' />
+                  <column datatype='real' name='max_fund_m' ordinal='5' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Industry_Share' inline='true' name='federated.0l5s66a0gcbwon1e7zcyu0k7mn65' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='adv_industry_share_by_year' name='textscan.0z3mrt20qlg0z61dy8zf81tsru7s'>
+            <connection class='textscan' directory='/Users/sagnikghosh/Desktop/Global-Layoffs-SQL-Project/Data/Outputs' filename='adv_industry_share_by_year.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0z3mrt20qlg0z61dy8zf81tsru7s' name='adv_industry_share_by_year.csv' table='[adv_industry_share_by_year#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+            <column datatype='integer' name='year' ordinal='0' />
+            <column datatype='string' name='industry' ordinal='1' />
+            <column datatype='integer' name='laid_off' ordinal='2' />
+            <column datatype='real' name='share_of_year' ordinal='3' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[adv_industry_share_by_year.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[adv_industry_share_by_year.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[adv_industry_share_by_year.csv_89EC0629206E43B68A6EF26D966F33F1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>industry</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[industry]</local-name>
+            <parent-name>[adv_industry_share_by_year.csv]</parent-name>
+            <remote-alias>industry</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[adv_industry_share_by_year.csv_89EC0629206E43B68A6EF26D966F33F1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>laid_off</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[laid_off]</local-name>
+            <parent-name>[adv_industry_share_by_year.csv]</parent-name>
+            <remote-alias>laid_off</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[adv_industry_share_by_year.csv_89EC0629206E43B68A6EF26D966F33F1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>share_of_year</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[share_of_year]</local-name>
+            <parent-name>[adv_industry_share_by_year.csv]</parent-name>
+            <remote-alias>share_of_year</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[adv_industry_share_by_year.csv_89EC0629206E43B68A6EF26D966F33F1]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='adv_industry_share_by_year.csv' datatype='table' name='[__tableau_internal_object_id__].[adv_industry_share_by_year.csv_89EC0629206E43B68A6EF26D966F33F1]' role='measure' type='quantitative' />
+      <column caption='Industry' datatype='string' name='[industry]' role='dimension' type='nominal' />
+      <column caption='Laid Off' datatype='integer' name='[laid_off]' role='measure' type='quantitative' />
+      <column caption='Share Of Year' datatype='real' name='[share_of_year]' role='dimension' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <column-instance column='[industry]' derivation='None' name='[none:industry:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='/Users/sagnikghosh/Documents/My Tableau Repository/Datasources/Industry_Share.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='10/21/2025 10:09:53 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <refresh>
+            <refresh-event add-from-file-path='Industry_Share' increment-value='%null%' refresh-type='create' rows-inserted='145' timestamp-start='2025-10-21 10:09:53.813' />
+          </refresh>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>year</remote-alias>
+              <ordinal>0</ordinal>
+              <family>adv_industry_share_by_year.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[adv_industry_share_by_year.csv_89EC0629206E43B68A6EF26D966F33F1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>industry</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[industry]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>industry</remote-alias>
+              <ordinal>1</ordinal>
+              <family>adv_industry_share_by_year.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>51</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[adv_industry_share_by_year.csv_89EC0629206E43B68A6EF26D966F33F1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>laid_off</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[laid_off]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>laid_off</remote-alias>
+              <ordinal>2</ordinal>
+              <family>adv_industry_share_by_year.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>131</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[adv_industry_share_by_year.csv_89EC0629206E43B68A6EF26D966F33F1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>share_of_year</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[share_of_year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>share_of_year</remote-alias>
+              <ordinal>3</ordinal>
+              <family>adv_industry_share_by_year.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>121</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[adv_industry_share_by_year.csv_89EC0629206E43B68A6EF26D966F33F1]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:industry:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;Crypto&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Legal&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Transportation&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Aerospace&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Gaming&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Sales&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Business Consulting and Services&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;HR&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Software Development&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Education&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Media&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Data&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Logistics&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Transportion&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;cloud&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Infrastructure&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Support&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Fitness&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Retail&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;AI&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Hardware&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Security&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Finance&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Real Estate&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Construction&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Insurance&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Telecommunications&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Energy&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Motor Vehicle Manufacturing&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Entertainment Providers&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Other&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Fintech&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Recruiting&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Food&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;SaaS&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;e-commerce&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Manufacturing&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Travel&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Consumer&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;IT Services&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Translation and Localization&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Appliances&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Healthcare&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Semiconductors&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Environmental Services&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Product&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;E-sport&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Marketing&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Biotechnology Research&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Hospitality&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Social posting site&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Australia&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='adv_industry_share_by_year.csv' id='adv_industry_share_by_year.csv_89EC0629206E43B68A6EF26D966F33F1'>
+            <properties context=''>
+              <relation connection='textscan.0z3mrt20qlg0z61dy8zf81tsru7s' name='adv_industry_share_by_year.csv' table='[adv_industry_share_by_year#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='integer' name='year' ordinal='0' />
+                  <column datatype='string' name='industry' ordinal='1' />
+                  <column datatype='integer' name='laid_off' ordinal='2' />
+                  <column datatype='real' name='share_of_year' ordinal='3' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Monthly_Rolling' inline='true' name='federated.16ykkl60gc0pqm1571ppl0ctht1t' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='kpi_monthly_trend_rolling' name='textscan.1k7smzl14zq6xj1015wz00t6u6u9'>
+            <connection class='textscan' directory='/Users/sagnikghosh/Desktop/Global-Layoffs-SQL-Project/Data/Outputs' filename='kpi_monthly_trend_rolling.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1k7smzl14zq6xj1015wz00t6u6u9' name='kpi_monthly_trend_rolling.csv' table='[kpi_monthly_trend_rolling#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+            <column datatype='date' name='month_start' ordinal='0' />
+            <column datatype='integer' name='laid_off_month' ordinal='1' />
+            <column datatype='integer' name='laid_off_rolling_3m' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[kpi_monthly_trend_rolling.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month_start</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[month_start]</local-name>
+            <parent-name>[kpi_monthly_trend_rolling.csv]</parent-name>
+            <remote-alias>month_start</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[kpi_monthly_trend_rolling.csv_AA0BC60B978D48C2B5CDCD7E74D16908]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>laid_off_month</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[laid_off_month]</local-name>
+            <parent-name>[kpi_monthly_trend_rolling.csv]</parent-name>
+            <remote-alias>laid_off_month</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[kpi_monthly_trend_rolling.csv_AA0BC60B978D48C2B5CDCD7E74D16908]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>laid_off_rolling_3m</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[laid_off_rolling_3m]</local-name>
+            <parent-name>[kpi_monthly_trend_rolling.csv]</parent-name>
+            <remote-alias>laid_off_rolling_3m</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[kpi_monthly_trend_rolling.csv_AA0BC60B978D48C2B5CDCD7E74D16908]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='kpi_monthly_trend_rolling.csv' datatype='table' name='[__tableau_internal_object_id__].[kpi_monthly_trend_rolling.csv_AA0BC60B978D48C2B5CDCD7E74D16908]' role='measure' type='quantitative' />
+      <column caption='Laid Off Month' datatype='integer' name='[laid_off_month]' role='dimension' type='quantitative' />
+      <column caption='Laid Off Rolling 3M' datatype='integer' name='[laid_off_rolling_3m]' role='measure' type='quantitative' />
+      <column caption='Month Start' datatype='date' name='[month_start]' role='dimension' type='ordinal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='/Users/sagnikghosh/Documents/My Tableau Repository/Datasources/Monthly_Rolling.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='10/21/2025 10:10:00 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <refresh>
+            <refresh-event add-from-file-path='Monthly_Rolling' increment-value='%null%' refresh-type='create' rows-inserted='55' timestamp-start='2025-10-21 10:10:00.681' />
+          </refresh>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>month_start</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[month_start]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>month_start</remote-alias>
+              <ordinal>0</ordinal>
+              <family>kpi_monthly_trend_rolling.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>55</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[kpi_monthly_trend_rolling.csv_AA0BC60B978D48C2B5CDCD7E74D16908]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>laid_off_month</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[laid_off_month]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>laid_off_month</remote-alias>
+              <ordinal>1</ordinal>
+              <family>kpi_monthly_trend_rolling.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>55</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[kpi_monthly_trend_rolling.csv_AA0BC60B978D48C2B5CDCD7E74D16908]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>laid_off_rolling_3m</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[laid_off_rolling_3m]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>laid_off_rolling_3m</remote-alias>
+              <ordinal>2</ordinal>
+              <family>kpi_monthly_trend_rolling.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>54</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[kpi_monthly_trend_rolling.csv_AA0BC60B978D48C2B5CDCD7E74D16908]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Australia&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='kpi_monthly_trend_rolling.csv' id='kpi_monthly_trend_rolling.csv_AA0BC60B978D48C2B5CDCD7E74D16908'>
+            <properties context=''>
+              <relation connection='textscan.1k7smzl14zq6xj1015wz00t6u6u9' name='kpi_monthly_trend_rolling.csv' table='[kpi_monthly_trend_rolling#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='date' name='month_start' ordinal='0' />
+                  <column datatype='integer' name='laid_off_month' ordinal='1' />
+                  <column datatype='integer' name='laid_off_rolling_3m' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Resilient' inline='true' name='federated.04k1up70iffwth1gbz5xh1kfc9c2' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='adv_resilient_companies' name='textscan.1wltzm00glxho113zzws811lp29l'>
+            <connection class='textscan' directory='/Users/sagnikghosh/Desktop/Global-Layoffs-SQL-Project/Data/Outputs' filename='adv_resilient_companies.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1wltzm00glxho113zzws811lp29l' name='adv_resilient_companies.csv' table='[adv_resilient_companies#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+            <column datatype='string' name='company' ordinal='0' />
+            <column datatype='integer' name='events' ordinal='1' />
+            <column datatype='integer' name='total_laid_off' ordinal='2' />
+            <column datatype='integer' name='max_raised_m' ordinal='3' />
+            <column datatype='real' name='worst_pct' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[adv_resilient_companies.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>company</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[company]</local-name>
+            <parent-name>[adv_resilient_companies.csv]</parent-name>
+            <remote-alias>company</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[adv_resilient_companies.csv_E590BE4D6C0346AAAFFF0C47998C93BD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>events</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[events]</local-name>
+            <parent-name>[adv_resilient_companies.csv]</parent-name>
+            <remote-alias>events</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[adv_resilient_companies.csv_E590BE4D6C0346AAAFFF0C47998C93BD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_laid_off</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_laid_off]</local-name>
+            <parent-name>[adv_resilient_companies.csv]</parent-name>
+            <remote-alias>total_laid_off</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[adv_resilient_companies.csv_E590BE4D6C0346AAAFFF0C47998C93BD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>max_raised_m</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[max_raised_m]</local-name>
+            <parent-name>[adv_resilient_companies.csv]</parent-name>
+            <remote-alias>max_raised_m</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[adv_resilient_companies.csv_E590BE4D6C0346AAAFFF0C47998C93BD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>worst_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[worst_pct]</local-name>
+            <parent-name>[adv_resilient_companies.csv]</parent-name>
+            <remote-alias>worst_pct</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[adv_resilient_companies.csv_E590BE4D6C0346AAAFFF0C47998C93BD]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='adv_resilient_companies.csv' datatype='table' name='[__tableau_internal_object_id__].[adv_resilient_companies.csv_E590BE4D6C0346AAAFFF0C47998C93BD]' role='measure' type='quantitative' />
+      <column caption='Company' datatype='string' name='[company]' role='dimension' type='nominal' />
+      <column caption='Events' datatype='integer' name='[events]' role='measure' type='quantitative' />
+      <column caption='Max Raised M' datatype='integer' name='[max_raised_m]' role='measure' type='quantitative' />
+      <column caption='Total Laid Off' datatype='integer' name='[total_laid_off]' role='measure' type='quantitative' />
+      <column caption='Worst Pct' datatype='real' name='[worst_pct]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='/Users/sagnikghosh/Documents/My Tableau Repository/Datasources/Resilient.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='10/21/2025 10:10:06 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <refresh>
+            <refresh-event add-from-file-path='Resilient' increment-value='%null%' refresh-type='create' rows-inserted='250' timestamp-start='2025-10-21 10:10:05.978' />
+          </refresh>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>company</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[company]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>company</remote-alias>
+              <ordinal>0</ordinal>
+              <family>adv_resilient_companies.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>250</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[adv_resilient_companies.csv_E590BE4D6C0346AAAFFF0C47998C93BD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>events</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[events]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>events</remote-alias>
+              <ordinal>1</ordinal>
+              <family>adv_resilient_companies.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[adv_resilient_companies.csv_E590BE4D6C0346AAAFFF0C47998C93BD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_laid_off</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[total_laid_off]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_laid_off</remote-alias>
+              <ordinal>2</ordinal>
+              <family>adv_resilient_companies.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>118</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[adv_resilient_companies.csv_E590BE4D6C0346AAAFFF0C47998C93BD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>max_raised_m</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[max_raised_m]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>max_raised_m</remote-alias>
+              <ordinal>3</ordinal>
+              <family>adv_resilient_companies.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>205</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[adv_resilient_companies.csv_E590BE4D6C0346AAAFFF0C47998C93BD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>worst_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[worst_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>worst_pct</remote-alias>
+              <ordinal>4</ordinal>
+              <family>adv_resilient_companies.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[adv_resilient_companies.csv_E590BE4D6C0346AAAFFF0C47998C93BD]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Australia&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='adv_resilient_companies.csv' id='adv_resilient_companies.csv_E590BE4D6C0346AAAFFF0C47998C93BD'>
+            <properties context=''>
+              <relation connection='textscan.1wltzm00glxho113zzws811lp29l' name='adv_resilient_companies.csv' table='[adv_resilient_companies#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='string' name='company' ordinal='0' />
+                  <column datatype='integer' name='events' ordinal='1' />
+                  <column datatype='integer' name='total_laid_off' ordinal='2' />
+                  <column datatype='integer' name='max_raised_m' ordinal='3' />
+                  <column datatype='real' name='worst_pct' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Helvetica'>Global Layoffs Over Time (3-Month Rolling)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Monthly_Rolling' name='federated.16ykkl60gc0pqm1571ppl0ctht1t' />
+          </datasources>
+          <datasource-dependencies datasource='federated.16ykkl60gc0pqm1571ppl0ctht1t'>
+            <column caption='Laid Off Month' datatype='integer' name='[laid_off_month]' role='dimension' type='quantitative' />
+            <column caption='Laid Off Rolling 3M' datatype='integer' name='[laid_off_rolling_3m]' role='measure' type='quantitative' />
+            <column caption='Month Start' datatype='date' name='[month_start]' role='dimension' type='ordinal' />
+            <column-instance column='[laid_off_month]' derivation='None' name='[none:laid_off_month:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[laid_off_rolling_3m]' derivation='Sum' name='[sum:laid_off_rolling_3m:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[month_start]' derivation='Year' name='[yr:month_start:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <tooltip column='[federated.16ykkl60gc0pqm1571ppl0ctht1t].[sum:laid_off_rolling_3m:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.16ykkl60gc0pqm1571ppl0ctht1t].[none:laid_off_month:qk]</rows>
+        <cols>[federated.16ykkl60gc0pqm1571ppl0ctht1t].[yr:month_start:ok]</cols>
+      </table>
+      <simple-id uuid='{88922502-1E1F-4AFB-97C0-A53191A4CE8A}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Top Industries by Layoffs (2020-2025)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='By_Industry' name='federated.0l7s76h1he7r8z16f0bbn0ddbiw9' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0l7s76h1he7r8z16f0bbn0ddbiw9'>
+            <column caption='Industry' datatype='string' name='[industry]' role='dimension' type='nominal' />
+            <column-instance column='[industry]' derivation='None' name='[none:industry:nk]' pivot='key' type='nominal' />
+            <column-instance column='[total_laid_off]' derivation='Sum' name='[sum:total_laid_off:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Laid Off' datatype='integer' name='[total_laid_off]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0l7s76h1he7r8z16f0bbn0ddbiw9].[none:industry:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0l7s76h1he7r8z16f0bbn0ddbiw9].[sum:total_laid_off:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0l7s76h1he7r8z16f0bbn0ddbiw9].[none:industry:nk]</rows>
+        <cols>[federated.0l7s76h1he7r8z16f0bbn0ddbiw9].[sum:total_laid_off:qk]</cols>
+      </table>
+      <simple-id uuid='{1F69B115-A7E9-4835-BC70-E89FFC7B1213}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Countries with Highest Layoffs</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='By_Country' name='federated.0mszysu0rje2ps1h9dwkl1l0hq63' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0mszysu0rje2ps1h9dwkl1l0hq63'>
+            <column caption='Country' datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[country]' derivation='None' name='[none:country:nk]' pivot='key' type='nominal' />
+            <column-instance column='[total_laid_off]' derivation='Sum' name='[sum:total_laid_off:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Laid Off' datatype='integer' name='[total_laid_off]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0mszysu0rje2ps1h9dwkl1l0hq63].[Longitude (generated)]' field-type='quantitative' max='33042429.875811122' min='-33097743.951250903' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0mszysu0rje2ps1h9dwkl1l0hq63].[Latitude (generated)]' field-type='quantitative' max='12056280.257194323' min='-5970408.535213694' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0mszysu0rje2ps1h9dwkl1l0hq63].[sum:total_laid_off:qk]' />
+              <lod column='[federated.0mszysu0rje2ps1h9dwkl1l0hq63].[none:country:nk]' />
+              <geometry column='[federated.0mszysu0rje2ps1h9dwkl1l0hq63].[Geometry (generated)]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0mszysu0rje2ps1h9dwkl1l0hq63].[Latitude (generated)]</rows>
+        <cols>[federated.0mszysu0rje2ps1h9dwkl1l0hq63].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{5EA87D9D-69CA-45BF-841F-B8BEE8C820FE}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Funding Quintile vs Layoff Scale</run>
+            <run>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Funding_vs_Layoffs' name='federated.0kqyrxx1x9oghx1gv3ytq1jhars8' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kqyrxx1x9oghx1gv3ytq1jhars8'>
+            <column caption='Avg Laid Off' datatype='real' name='[avg_laid_off]' role='measure' type='quantitative' />
+            <column aggregation='Sum' caption='Fund Quintile' datatype='integer' name='[fund_quintile]' role='dimension' type='ordinal' />
+            <column caption='Max Fund M' datatype='real' name='[max_fund_m]' role='measure' type='quantitative' />
+            <column caption='Median Laid Off' datatype='real' name='[median_laid_off]' role='measure' type='quantitative' />
+            <column-instance column='[fund_quintile]' derivation='None' name='[none:fund_quintile:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[avg_laid_off]' derivation='Sum' name='[sum:avg_laid_off:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[max_fund_m]' derivation='Sum' name='[sum:max_fund_m:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[median_laid_off]' derivation='Sum' name='[sum:median_laid_off:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.0kqyrxx1x9oghx1gv3ytq1jhars8].[sum:max_fund_m:qk]' />
+              <text column='[federated.0kqyrxx1x9oghx1gv3ytq1jhars8].[sum:median_laid_off:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0kqyrxx1x9oghx1gv3ytq1jhars8].[sum:avg_laid_off:qk]</rows>
+        <cols>[federated.0kqyrxx1x9oghx1gv3ytq1jhars8].[none:fund_quintile:ok]</cols>
+      </table>
+      <simple-id uuid='{5F17B303-C4F9-41D0-92E1-22375A663FA5}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'><![CDATA[High-Funding Companies with < 10 % Layoffs]]></run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Resilient' name='federated.04k1up70iffwth1gbz5xh1kfc9c2' />
+          </datasources>
+          <datasource-dependencies datasource='federated.04k1up70iffwth1gbz5xh1kfc9c2'>
+            <column caption='Company' datatype='string' name='[company]' role='dimension' type='nominal' />
+            <column caption='Max Raised M' datatype='integer' name='[max_raised_m]' role='measure' type='quantitative' />
+            <column-instance column='[company]' derivation='None' name='[none:company:nk]' pivot='key' type='nominal' />
+            <column-instance column='[max_raised_m]' derivation='Sum' name='[sum:max_raised_m:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_laid_off]' derivation='Sum' name='[sum:total_laid_off:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[worst_pct]' derivation='Sum' name='[sum:worst_pct:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Laid Off' datatype='integer' name='[total_laid_off]' role='measure' type='quantitative' />
+            <column caption='Worst Pct' datatype='real' name='[worst_pct]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.04k1up70iffwth1gbz5xh1kfc9c2].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.04k1up70iffwth1gbz5xh1kfc9c2].[sum:max_raised_m:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.04k1up70iffwth1gbz5xh1kfc9c2].[sum:total_laid_off:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.04k1up70iffwth1gbz5xh1kfc9c2].[sum:worst_pct:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.04k1up70iffwth1gbz5xh1kfc9c2].[none:company:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.04k1up70iffwth1gbz5xh1kfc9c2].[sum:max_raised_m:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.04k1up70iffwth1gbz5xh1kfc9c2].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.04k1up70iffwth1gbz5xh1kfc9c2].[:Measure Names]' value='122' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.04k1up70iffwth1gbz5xh1kfc9c2].[Multiple Values]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.04k1up70iffwth1gbz5xh1kfc9c2].[none:company:nk]</rows>
+        <cols>[federated.04k1up70iffwth1gbz5xh1kfc9c2].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{0347BE8D-EC98-4877-A9DE-3B4A5B0A56B8}' />
+    </worksheet>
+    <worksheet name='Sheet 6'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Layoff Distribution by Industry and Year</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Industry_Share' name='federated.0l5s66a0gcbwon1e7zcyu0k7mn65' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0l5s66a0gcbwon1e7zcyu0k7mn65'>
+            <column caption='Industry' datatype='string' name='[industry]' role='dimension' type='nominal' />
+            <column caption='Laid Off' datatype='integer' name='[laid_off]' role='measure' type='quantitative' />
+            <column-instance column='[industry]' derivation='None' name='[none:industry:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[laid_off]' derivation='Sum' name='[sum:laid_off:qk]' pivot='key' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.0l5s66a0gcbwon1e7zcyu0k7mn65].[none:industry:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Aerospace&quot;</bucket>
+              <bucket>&quot;AI&quot;</bucket>
+              <bucket>&quot;Appliances&quot;</bucket>
+              <bucket>&quot;Biotechnology Research&quot;</bucket>
+              <bucket>&quot;Business Consulting and Services&quot;</bucket>
+              <bucket>&quot;cloud&quot;</bucket>
+              <bucket>&quot;Construction&quot;</bucket>
+              <bucket>&quot;Consumer&quot;</bucket>
+              <bucket>&quot;Crypto&quot;</bucket>
+              <bucket>&quot;Data&quot;</bucket>
+              <bucket>&quot;e-commerce&quot;</bucket>
+              <bucket>&quot;E-sport&quot;</bucket>
+              <bucket>&quot;Education&quot;</bucket>
+              <bucket>&quot;Energy&quot;</bucket>
+              <bucket>&quot;Entertainment Providers&quot;</bucket>
+              <bucket>&quot;Environmental Services&quot;</bucket>
+              <bucket>&quot;Finance&quot;</bucket>
+              <bucket>&quot;Fintech&quot;</bucket>
+              <bucket>&quot;Fitness&quot;</bucket>
+              <bucket>&quot;Food&quot;</bucket>
+              <bucket>&quot;Gaming&quot;</bucket>
+              <bucket>&quot;Hardware&quot;</bucket>
+              <bucket>&quot;Healthcare&quot;</bucket>
+              <bucket>&quot;Hospitality&quot;</bucket>
+              <bucket>&quot;HR&quot;</bucket>
+              <bucket>&quot;Infrastructure&quot;</bucket>
+              <bucket>&quot;Insurance&quot;</bucket>
+              <bucket>&quot;IT Services&quot;</bucket>
+              <bucket>&quot;Legal&quot;</bucket>
+              <bucket>&quot;Logistics&quot;</bucket>
+              <bucket>&quot;Manufacturing&quot;</bucket>
+              <bucket>&quot;Marketing&quot;</bucket>
+              <bucket>&quot;Media&quot;</bucket>
+              <bucket>&quot;Motor Vehicle Manufacturing&quot;</bucket>
+              <bucket>&quot;Other&quot;</bucket>
+              <bucket>&quot;Product&quot;</bucket>
+              <bucket>&quot;Recruiting&quot;</bucket>
+              <bucket>&quot;Retail&quot;</bucket>
+              <bucket>&quot;Real Estate&quot;</bucket>
+              <bucket>&quot;SaaS&quot;</bucket>
+              <bucket>&quot;Sales&quot;</bucket>
+              <bucket>&quot;Security&quot;</bucket>
+              <bucket>&quot;Semiconductors&quot;</bucket>
+              <bucket>&quot;Social posting site&quot;</bucket>
+              <bucket>&quot;Software Development&quot;</bucket>
+              <bucket>&quot;Support&quot;</bucket>
+              <bucket>&quot;Telecommunications&quot;</bucket>
+              <bucket>&quot;Translation and Localization&quot;</bucket>
+              <bucket>&quot;Transportation&quot;</bucket>
+              <bucket>&quot;Transportion&quot;</bucket>
+              <bucket>&quot;Travel&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0l5s66a0gcbwon1e7zcyu0k7mn65].[none:industry:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0l5s66a0gcbwon1e7zcyu0k7mn65].[sum:laid_off:qk]</rows>
+        <cols>[federated.0l5s66a0gcbwon1e7zcyu0k7mn65].[none:year:qk]</cols>
+      </table>
+      <simple-id uuid='{C15E2004-EAF9-4417-9C27-72152E296C4C}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Impact'>Global Tech Layoffs 2020–2025: Funding, Trends &amp; Resilience</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size maxheight='800' maxwidth='1300' minheight='800' minwidth='1300' preset-index='17' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98000' id='23' param='vert' type-v2='layout-flow' w='98770' x='615' y='1000'>
+            <zone h='4750' id='24' type-v2='title' w='98770' x='615' y='1000'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='93250' id='21' type-v2='layout-basic' w='98770' x='615' y='5750'>
+              <zone h='23312' id='9' param='horz' type-v2='layout-flow' w='98770' x='615' y='29060'>
+                <zone h='23062' id='7' type-v2='layout-basic' w='86308' x='692' y='29185'>
+                  <zone h='23062' id='17' param='horz' type-v2='layout-flow' w='86308' x='692' y='29185'>
+                    <zone h='23062' id='5' name='Sheet 2' w='45385' x='692' y='29185'>
+                      <layout-cache minwidth='260' type-h='fixed' type-w='scalable' />
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='dashed' />
+                        <format attr='border-width' value='1' />
+                        <format attr='margin' value='4' />
+                      </zone-style>
+                    </zone>
+                    <zone h='23062' id='6' name='Sheet 3' w='40923' x='46077' y='29185'>
+                      <layout-cache minwidth='202' type-h='fixed' type-w='scalable' />
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='dashed' />
+                        <format attr='border-width' value='1' />
+                        <format attr='margin' value='4' />
+                      </zone-style>
+                    </zone>
+                  </zone>
+                </zone>
+                <zone fixed-size='160' h='23062' id='8' is-fixed='true' param='vert' type-v2='layout-flow' w='12308' x='87000' y='29185'>
+                  <zone fixed-size='156' h='20500' id='10' is-fixed='true' name='Sheet 3' pane-specification-id='0' param='[federated.0mszysu0rje2ps1h9dwkl1l0hq63].[sum:total_laid_off:qk]' type-v2='color' w='12308' x='87000' y='29185'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                </zone-style>
+              </zone>
+              <zone h='20579' id='18' param='horz' type-v2='layout-flow' w='98770' x='615' y='52372'>
+                <zone fixed-size='530' h='20329' id='11' is-fixed='true' name='Sheet 4' w='41384' x='692' y='52497'>
+                  <layout-cache minheight='182' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='207' h='20329' id='12' is-fixed='true' name='Sheet 4' pane-specification-id='0' param='[federated.0kqyrxx1x9oghx1gv3ytq1jhars8].[sum:max_fund_m:qk]' type-v2='color' w='16538' x='42076' y='52497'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='dashed' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='20329' id='13' name='Sheet 5' w='40693' x='58614' y='52497'>
+                  <layout-cache cell-count-w='3' non-cell-size-w='158' type-h='fixed' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                </zone-style>
+              </zone>
+              <zone h='26049' id='19' param='horz' type-v2='layout-flow' w='98770' x='615' y='72951'>
+                <zone h='25799' id='14' name='Sheet 6' w='57078' x='692' y='73076'>
+                  <layout-cache minwidth='159' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='532' h='25799' id='15' is-fixed='true' name='Sheet 6' pane-specification-id='0' param='[federated.0l5s66a0gcbwon1e7zcyu0k7mn65].[none:industry:nk]' type-v2='color' w='41538' x='57770' y='73076'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                </zone-style>
+              </zone>
+              <zone h='23310' id='20' param='horz' type-v2='layout-flow' w='98770' x='615' y='5750'>
+                <zone h='23060' id='3' name='Sheet 1' w='98616' x='692' y='5875'>
+                  <layout-cache cell-count-w='6' minheight='176' non-cell-size-w='70' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run fontalignment='1' fontcolor='#000000' fontname='Impact'>Global Tech Layoffs 2020–2025: Funding, Trends &amp; Resilience</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1400' minheight='1400' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='28' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='27' param='vert' type-v2='layout-flow' w='98770' x='615' y='1000'>
+                <zone h='4750' id='24' type-v2='title' w='98770' x='615' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='174' h='23060' id='3' is-fixed='true' name='Sheet 1' w='98616' x='692' y='5875'>
+                  <layout-cache cell-count-w='6' minheight='176' non-cell-size-w='70' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='175' h='23062' id='5' is-fixed='true' name='Sheet 2' w='45385' x='692' y='29185'>
+                  <layout-cache minwidth='260' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='dashed' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='175' h='23062' id='6' is-fixed='true' name='Sheet 3' w='40923' x='46077' y='29185'>
+                  <layout-cache minwidth='202' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='dashed' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='156' h='20500' id='10' name='Sheet 3' pane-specification-id='0' param='[federated.0mszysu0rje2ps1h9dwkl1l0hq63].[sum:total_laid_off:qk]' type-v2='color' w='12308' x='87000' y='29185'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='155' h='20329' id='11' is-fixed='true' name='Sheet 4' w='41384' x='692' y='52497'>
+                  <layout-cache minheight='182' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='207' h='20329' id='12' name='Sheet 4' pane-specification-id='0' param='[federated.0kqyrxx1x9oghx1gv3ytq1jhars8].[sum:max_fund_m:qk]' type-v2='color' w='16538' x='42076' y='52497'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='dashed' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='155' h='20329' id='13' is-fixed='true' name='Sheet 5' w='40693' x='58614' y='52497'>
+                  <layout-cache cell-count-w='3' non-cell-size-w='158' type-h='fixed' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='198' h='25799' id='14' is-fixed='true' name='Sheet 6' w='57078' x='692' y='73076'>
+                  <layout-cache minwidth='159' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='532' h='25799' id='15' name='Sheet 6' pane-specification-id='0' param='[federated.0l5s66a0gcbwon1e7zcyu0k7mn65].[none:industry:nk]' type-v2='color' w='41538' x='57770' y='73076'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{36A0A7BA-EBB4-40A0-B01C-645BD0A73208}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='156'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{CA604882-51DC-42C4-BBAB-DCCE1F7CE4CF}' />
+    </window>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F84486FD-BF00-4038-A008-EA785347D1A1}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mszysu0rje2ps1h9dwkl1l0hq63].[sum:total_laid_off:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2C292715-E6BA-4E66-A010-EF4319C587DA}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0kqyrxx1x9oghx1gv3ytq1jhars8].[sum:max_fund_m:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8E264B16-B7B6-4D86-84DF-8A33D5D1FF36}' />
+    </window>
+    <window class='worksheet' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B08339EA-B2A8-464E-9642-3FB2499848BF}' />
+    </window>
+    <window class='worksheet' name='Sheet 6'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0l5s66a0gcbwon1e7zcyu0k7mn65].[none:industry:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{A0CBDF2F-A894-49D4-8E3D-16CCA49AA772}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Sheet 1'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 2' />
+        <viewpoint name='Sheet 3'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 4'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 5'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='Sheet 6' />
+      </viewpoints>
+      <active id='3' />
+      <simple-id uuid='{41950D27-5EE7-4684-8283-B86CCD9F1AA0}' />
+    </window>
+  </windows>
+</workbook>
