@@ -7,9 +7,9 @@
 
 ## 🔎 Business Questions
 - What were the global trends in the technology sector layoffs from 2020 to 2025?
-- Which **industries** and **countries** accounted for the largest workforce reductions?
+- Which industries and countries accounted for the largest workforce reductions?
 - Is there a correlation between higher funding levels and the magnitude of layoffs conducted by companies?
-- Which companies look **resilient** (high funding, consistently low layoff %)?
+- Which companies look resilient (high funding, consistently low layoff %)?
 
 ---
 
@@ -23,17 +23,29 @@
 
 ## 📂 Repository Structure
 Global-Layoffs-SQL-Project/
+
 ├── data/
+
 │ ├── layoffs.csv # original Kaggle file(s)
+
 │ ├── locations.csv # location lookup
+
 │ └── outputs/ # exported results (CSV)
+
 ├── images/
+
 │ └── dashboard_preview.png # Tableau screenshot(s)
+
 ├── sql/
+
 │ ├── 01_create_tables.sql # raw → staged tables
+
 │ ├── 02_data_cleaning.sql # typed, cleaned model (layoffs_clean_final3)
+
 │ ├── 03_kpis.sql # core KPIs (year, industry, country, trend)
+
 │ └── 04_advanced_analysis.sql # severity index, funding, resilience, etc.
+
 └── README.md
 
 ---
@@ -76,10 +88,10 @@ It should be noted that public layoff disclosures frequently omit total workforc
 ---
 
 ## 🧠 Findings (high level)
--Global layoffs exhibited **distinct increases** after 2022. The three-month rolling average highlights a significant spike in 2023.
-The **cloud, consumer, finance, and transportation sectors** were among those most affected in terms of total headcount reductions.
-- **Funding vs Layoffs:** higher funding tiers correlate with larger event sizes (see funding quintiles analysis).
-- A small set of **resilient firms** raised substantial capital yet kept layoff % ≤ 10%.
+-Global layoffs exhibited distinct increases after 2022. The three-month rolling average highlights a significant spike in 2023.
+The cloud, consumer, finance, and transportation sectors were among those most affected in terms of total headcount reductions.
+- Funding vs Layoffs: higher funding tiers correlate with larger event sizes (see funding quintiles analysis).
+- A small set of resilient firms raised substantial capital yet kept layoff % ≤ 10%.
 
 
 
@@ -91,17 +103,6 @@ The **cloud, consumer, finance, and transportation sectors** were among those mo
 
 > If published, add your live link here:
 > **Live dashboard:** _https://public.tableau.com/views/GlobalTechLayoffs20202025SQLtoInsights/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-
----
-
-## ▶️ Reproduce Locally (quick start)
-1. Create a database `layoffs_project` in PostgreSQL.
-2. Run `sql/01_create_tables.sql` to create raw line tables & staged splits.  
-   - Import with `\copy` (1-column load using `DELIMITER E'\x01'` to preserve semicolons).
-3. Run `sql/02_data_cleaning.sql` → builds `layoffs_clean_final3`.
-4. Run `sql/03_kpis.sql` and `sql/04_advanced_analysis.sql`.  
-   Export each result to `data/outputs/` via pgAdmin (“Save results to file”).
-5. Open the CSVs in **Tableau** to recreate the dashboard.
 
 ---
 
